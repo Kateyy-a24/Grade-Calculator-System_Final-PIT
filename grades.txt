@@ -1,0 +1,27 @@
+Name: MANSIRIKO HOKKAIDO
+Q1: 99.00
+Q2: 95.00
+Q3: 98.00
+Q4: 97.00
+Average: 97.25
+Result: PASSED
+ CONGRATULATIONS!, YOU'VE PASSED THE SUBJECT!
+========================================
+Name: BLACKPINK ENHYPEN
+Q1: 89.00
+Q2: 76.00
+Q3: 75.00
+Q4: 69.00
+Average: 77.25
+Result: PASSED
+ CONGRATULATIONS!, YOU'VE PASSED THE SUBJECT!
+========================================
+Name: HOUSE OF TORINO
+Q1: 77.00
+Q2: 71.00
+Q3: 70.00
+Q4: 69.00
+Average: 71.75
+Result: FAILED
+ SORRY, YOU'VE FAILED THE SUBJECT. BETTER LUCK NEXT TIME!
+========================================
